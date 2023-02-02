@@ -7,7 +7,7 @@
 <p> 1. Go to your Lucy -Products and choose the product where you want to upload the BOM </p>
 <p> 2. Click on the green "Upload" button, choose the CSV you have downloaded and then click on the blue "Upload" button. The upload status will change to "Processing". Wait and check until it is back to "Successful" to see the new libraries from the upload. </p>
 
-![upload](https://user-images.githubusercontent.com/124244116/216333224-4ebf7c16-a2a9-439f-8aa8-9a727f893a99.png)
+![upload](https://user-images.githubusercontent.com/124244116/216333224-4ebf7c16-a2a9-439f-8aa8-9a727f893a99.png | width=100)
 ![Capture](https://user-images.githubusercontent.com/124244116/216334318-2cf627e9-4aa4-456a-998f-8fe50ea5cd4f.PNG)
 
 <pre>Upload Status:
