@@ -1,7 +1,7 @@
 <h1> Lucy User Manual </h1>
 <h2> Create OSS List Delivery - Workflow </h2>
 <h3> Create or open Product </h3>
-<p> Go to the overview page of all products: Lucy - Products </p>
+<p> Go to the overview page of all products - Lucy - Products </p>
 <p> Search if your product has already been created. If yes, then open the detail view of the product, otherwise create a new product via the "Create a new Product" button and fill all necessary fields as needed.</p>
 <h3> Upload BOM </h3>
 <p> 1. Go to your Lucy -Products and choose the product where you want to upload the BOM </p>
