@@ -1,4 +1,5 @@
 <details>
+```
 {<br>
     "artifactId": "string",<br>
     "comment": "string",<br>
@@ -177,6 +178,7 @@
     "type": "ALPINE",<br>
     "version": "string"<br>
   }<br>
+```
 </details>
 
 
