@@ -7,8 +7,8 @@ Go to the overview page of all products - Lucy - Products
 Search if your product has already been created. If yes, then open the detail view of the product, otherwise create a new product via the "Create a new Product" button and fill all necessary fields as needed.
 
 ### Upload BOM
-<p> 1. Go to your Lucy -Products and choose the product where you want to upload the BOM </p>
-<p> 2. Click on the green "Upload" button, choose the CSV you have downloaded and then click on the blue "Upload" button. The upload status will change to "Processing". Wait and check until it is back to "Successful" to see the new libraries from the upload. </p>
+* <p> 1. Go to your Lucy -Products and choose the product where you want to upload the BOM </p>
+* <p> 2. Click on the green "Upload" button, choose the CSV you have downloaded and then click on the blue "Upload" button. The upload status will change to "Processing". Wait and check until it is back to "Successful" to see the new libraries from the upload. </p>
 
 <img src="https://user-images.githubusercontent.com/124244116/216333224-4ebf7c16-a2a9-439f-8aa8-9a727f893a99.png" width="75">
 <br>
