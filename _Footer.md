@@ -47,8 +47,9 @@ License column should not contain toxic licenses (e.g. Strong Copyleft or Forbid
 <p> After the product has been finally evaluated, the archives and files must be transferred to our servers for historisation.</p>
 <p> For the source code archive the "Download" option can be used:</p>
 
-![source code archive](https://user-images.githubusercontent.com/124244116/216344939-177c8e16-1a1a-4b59-bc4f-22ab96222450.PNG)
-![full archive](https://user-images.githubusercontent.com/124244116/216344980-9fb1f697-fff7-4466-bcf2-24e5f9d2e250.PNG)
+<img src="https://user-images.githubusercontent.com/124244116/216344939-177c8e16-1a1a-4b59-bc4f-22ab96222450.PNG" width="300">
+<br>
+<img src="https://user-images.githubusercontent.com/124244116/216344980-9fb1f697-fff7-4466-bcf2-24e5f9d2e250.PNG" width="300">
 
 <h3> Close and Create new Product</h3>
 <p> Edit the product and check the "Delivered" field:</p>
