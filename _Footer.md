@@ -1,6 +1,6 @@
 <h1> Lucy User Manual </h1>
 <h2> Create OSS List Delivery - Workflow </h2>
-<h3> Create or open Product </h3>
+(h3) Create or open Product
 Go to the overview page of all products - Lucy - Products
 Search if your product has already been created. If yes, then open the detail view of the product, otherwise create a new product via the "Create a new Product" button and fill all necessary fields as needed.
 
