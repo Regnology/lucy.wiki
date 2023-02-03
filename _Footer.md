@@ -30,11 +30,11 @@ Search if your product has already been created. If yes, then open the detail vi
 <h3> Download Lists and Archives</h3>
 <p> Download the "Publish" OSS list, License Text Archive and the "Delivery" Source Code Archive from the "Reports" tab.</p>
 
-<img src="https://user-images.githubusercontent.com/124244116/216338589-9af06436-f3b1-40b5-b18e-f0aea4ce738b.PNG" width="100">
+<img src="https://user-images.githubusercontent.com/124244116/216338589-9af06436-f3b1-40b5-b18e-f0aea4ce738b.PNG" width="300">
 <br>
-<img src="https://user-images.githubusercontent.com/124244116/216338681-2b24a849-edfd-40d6-9711-a76a4e50cfaa.PNG" width="100">
+<img src="https://user-images.githubusercontent.com/124244116/216338681-2b24a849-edfd-40d6-9711-a76a4e50cfaa.PNG" width="300">
 <br>
-<img src="https://user-images.githubusercontent.com/124244116/216338719-3e6bf76f-7f0d-49ad-a706-75836582e017.PNG" width="100">
+<img src="https://user-images.githubusercontent.com/124244116/216338719-3e6bf76f-7f0d-49ad-a706-75836582e017.PNG" width="300">
 
 <h3> Check Lists and Archives</h3>
 <p> License Text Archive</p>
