@@ -69,16 +69,17 @@ Search if your product has already been created. If yes, then open the detail vi
 <h2> Fix incorrect Libraries</h2>
 <p> Open the detail view of a library. If it contains wrong information, click on "Edit" and change the respective fields. 
 Save your changes with the "Save" button. </p>
-<p> Library with "Unknown" license</p>
-<pre>1. Search for the library and check if the license could not be correctly identified from the "Original License" field or it is a complete new license.
-2. If it could not be correctly identified then "Edit" this library and set the correct license manually. 
-3. The "License" and "License To Publish" field should be set with the correct license(s).
-4. If it is a new license then go to the "License" entity and create a new license with the correct information. 
-5. "Edit" the library and set the new license for the "License" and "License To Publish" field.</pre>
 
-<p> Library with "Non-Licensed" license</p>
-<pre>Search manually for the correct license (e.g., Google, Github, Fossology). 
-Create a new license if necessary and set the license for the "License" and "License To Publish" field.</pre>
+<b>Library with "Unknown" license</b>
+* Search for the library and check if the license could not be correctly identified from the "Original License" field or it is a complete new license.
+* If it could not be correctly identified then "Edit" this library and set the correct license manually. 
+* The "License" and "License To Publish" field should be set with the correct license(s).
+* If it is a new license then go to the "License" entity and create a new license with the correct information. 
+* "Edit" the library and set the new license for the "License" and "License To Publish" field.
+
+<b>Library with "Non-Licensed" license</b>
+* Search manually for the correct license (e.g., Google, Github, Fossology). 
+* Create a new license if necessary and set the license for the "License" and "License To Publish" field.
 
 <h2> Library fields explanation</h2>
 <p> License</p>
