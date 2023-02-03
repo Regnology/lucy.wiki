@@ -38,14 +38,13 @@ Search if your product has already been created. If yes, then open the detail vi
 
 <h3> Check Lists and Archives</h3>
 
-<b>License Text Archive<b>
-
+<b>License Text Archive</b>
 * Unpack the License Text Archive and check if the HTML is displayed correctly and the links work.<br>
 * Check if the information in the HTML are correct. Like the name of the product, version and disclaimer.
 
-<p> License Text Archive and "Publish" OSS List</p>
-<pre>License column should not contain "Unknown" or "Non-Licensed" licenses.
-License column should not contain toxic licenses (e.g. Strong Copyleft or Forbidden licenses). </pre>
+<b>License Text Archive and "Publish" OSS List</b>
+* License column should not contain "Unknown" or "Non-Licensed" licenses.
+* License column should not contain toxic licenses (e.g. Strong Copyleft or Forbidden licenses).
 
 <p> Source Code Archive</p>
 <pre> In the source code archive, you can see the libraries that have a license set with the "Share Source" requirement. </pre>
