@@ -46,8 +46,8 @@ Search if your product has already been created. If yes, then open the detail vi
 * License column should not contain "Unknown" or "Non-Licensed" licenses.
 * License column should not contain toxic licenses (e.g. Strong Copyleft or Forbidden licenses).
 
-<p> Source Code Archive</p>
-<pre> In the source code archive, you can see the libraries that have a license set with the "Share Source" requirement. </pre>
+<b>Source Code Archive</b>
+* In the source code archive, you can see the libraries that have a license set with the "Share Source" requirement.
 
 <h3> Transfer Archives and Files</h3>
 <p> After the product has been finally evaluated, the archives and files must be transferred to our servers for historisation.</p>
