@@ -60,7 +60,8 @@ License column should not contain toxic licenses (e.g. Strong Copyleft or Forbid
 ![create new version](https://user-images.githubusercontent.com/124244116/216351949-49c3dbcb-d282-47c5-bf38-52f36d7c1bbc.PNG)
 
 <h2> Fix incorrect Libraries</h2>
-<p> Open the detail view of a library. If it contains wrong information, click on "Edit" and change the respective fields. Save your changes with the "Save" button. </p>
+<p> Open the detail view of a library. If it contains wrong information, click on "Edit" and change the respective fields. 
+Save your changes with the "Save" button. </p>
 <p> Library with "Unknown" license</p>
 <pre>1. Search for the library and check if the license could not be correctly identified from the "Original License" field or it is a complete new license.
 2. If it could not be correctly identified then "Edit" this library and set the correct license manually. 
@@ -111,7 +112,8 @@ The license text should be formatted using HTML. The "Preview" field shows the H
 <pre>If the license URL is set and the field itself is empty, then the license text is automatically downloaded from the URL after saving.
 Here you must pay attention which license URL is set, because the complete HTML page is always downloaded. 
 For Github URLs it is sufficient if the link points to a specific file (e.g. License.txt), because for Github there is already the support that only the content of the file is downloaded. 
-For other platforms, such as Bitbucket or Gitlab, the URL to the "raw" content should be stored in the best case. Otherwise, the downloaded content should be manually adjusted afterwards.</pre>
+For other platforms, such as Bitbucket or Gitlab, the URL to the "raw" content should be stored in the best case. 
+Otherwise, the downloaded content should be manually adjusted afterwards.</pre>
 
 <p> Source Code URL</p>
 <pre>The "Source Code URL" field is the link to the downloadable source code archive. You should make sure that the URL is the link to the archive with the uncompiled files.
@@ -119,7 +121,8 @@ The URL must be the direct download of the archive, so when you click on the lin
 This is necessary because this link is also used for creating the "Source Code Archives" for products, otherwise the correct archive will not be downloaded.</pre>
 
 <p> Auto-completion of Source Code URL field</p>
-<pre>If the Library Type is set and the field itself is empty, then it will automatically try to find the correct URL after saving. If no URL can be found, then "No URL found" is set.
+<pre>If the Library Type is set and the field itself is empty, then it will automatically try to find the correct URL after saving. 
+If no URL can be found, then "No URL found" is set.
 Auto-completion is working for the following Library Types: github, golang, maven, npm, nuget, pypi.</pre>
 
 <p> Comment</p>
@@ -127,7 +130,8 @@ Auto-completion is working for the following Library Types: github, golang, mave
 This can be information about modifications, delivery info or explanations about certain decisions etc.</pre>
 
 <h2> File Upload</h2>
-<p> When uploading files, a specific format is required depending on the entity and file type. Files can be uploaded for a Product, Library or License entity.</p>
+<p> When uploading files, a specific format is required depending on the entity and file type.</p> 
+<p> Files can be uploaded for a Product, Library or License entity.</p>
 <p> The upload page can be reached via "Upload" -> "Create a new Upload".</p>
 
 <p> Product / Library Upload</p>
@@ -137,8 +141,8 @@ For already existing libraries, if the file has information for fields of a libr
 Libraries are identified by the unique combination of GroupId, ArtifactId and Version.
 An upload never overwrites already existing information!
 The upload for the library entity is identical to that for a product except that no product ID needs to be defined. 
-Libraries are created and empty fields are completed.</pre>
-<pre>The upload supports different file formats:
+Libraries are created and empty fields are completed.
+The upload supports different file formats:
 CSV
 XML (created by a CycloneDX plugin)
 JSON (created by Lucy)</pre>
@@ -147,7 +151,7 @@ JSON (created by Lucy)</pre>
 <pre>When uploading licenses, licenses that are not present in the database are created or licenses with missing information are completed.
 If missing information of a license should be completed, then the ShortIdentifier must be identical with the value as stored in the database.
 An upload never overwrites existing information, except for Requirements. 
-A license always contains exactly the requirements that were defined in the file.</pre>
-<pre>The upload supports different file formats:
+A license always contains exactly the requirements that were defined in the file.
+The upload supports different file formats:
 CSV
 JSON (created by Lucy)</pre>
