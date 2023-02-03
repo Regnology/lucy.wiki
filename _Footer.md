@@ -19,9 +19,9 @@ Search if your product has already been created. If yes, then open the detail vi
 * Processing: Lucy is still processing the upload. Wait until is finished (if it takes longer than 10 minutes, then an error may have occurred).
 * Failure: Lucy could not read and process the upload. Check log files for more information.
 
-![succes](https://user-images.githubusercontent.com/124244116/216334812-1e0c7f88-67f1-420c-8508-64f4c7c53d9e.png)
-![processing](https://user-images.githubusercontent.com/124244116/216334833-b55d8649-a939-44a8-9241-40a7c1c2d511.png)
-![failure-2](https://user-images.githubusercontent.com/124244116/216335115-2f40946f-c07e-499e-b593-ed6549f81b05.png)
+<img src="https://user-images.githubusercontent.com/124244116/216334812-1e0c7f88-67f1-420c-8508-64f4c7c53d9e.png" width="300">
+<img src="https://user-images.githubusercontent.com/124244116/216334833-b55d8649-a939-44a8-9241-40a7c1c2d511.png" width="300">
+<img src="https://user-images.githubusercontent.com/124244116/216335115-2f40946f-c07e-499e-b593-ed6549f81b05.png" width="300">
 
 <p> You can use the "Reload" button to check if the upload status and libraries has changed.</p>
 
