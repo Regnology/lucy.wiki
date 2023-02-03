@@ -107,7 +107,7 @@ Save your changes with the "Save" button. </p>
 * If the Library Type is set and the field itself is empty, then it will automatically try to find the correct URL after saving. If no URL can be found, then "No URL found" is set.<br>
 * Auto-completion is working for the following Library Types: github, golang, maven, npm, nuget, pypi.
 
-<b>License Text>/b>
+<b>License Text</b>
 * The "License Text" field contains the complete license text, which must be published, of the library. 
 * The license texts of different licenses are appended under each other. Multiple "=" characters should be used as separator.
 * The license text should be formatted using HTML. The "Preview" field shows the HTML code rendered.
@@ -177,19 +177,6 @@ APPLICATION_FOSSOLOGY_TOKEN=</p>
 This means it must be updated manually on a regular basis!</p>
 
 <p> Guide</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
