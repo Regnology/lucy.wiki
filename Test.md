@@ -1,4 +1,5 @@
 <details>
+</details>
 ```
 {<br>
     "artifactId": "string",<br>
@@ -179,6 +180,4 @@
     "version": "string"<br>
   }<br>
 ```
-</details>
-
 
