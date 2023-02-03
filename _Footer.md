@@ -84,11 +84,11 @@ Save your changes with the "Save" button. </p>
 <h2> Library fields explanation</h2>
 
 <b>License</b>
-<p>Are three different license fields for a library:</p>
-* License: These are the licenses of the whole library. Mostly defined by the copyright holder.Here we have and specify licenses with "OR" and "AND" links.
-* License To Publish: These are the licenses you want to publish in your reports. In case of "OR" links the license with the lowest risk is selected. Only "AND" linked licenses can be specified.
+* Are three different license fields for a library:<br>
+* License: These are the licenses of the whole library. Mostly defined by the copyright holder.Here we have and specify licenses with "OR" and "AND" links.<br>
+* License To Publish: These are the licenses you want to publish in your reports. In case of "OR" links the license with the lowest risk is selected. Only "AND" linked licenses can be specified.<br>
 * License Of Files: These are licenses found through a deep scan with different tools (e.g. Fossology, FossID) or manually in the source code archive. 
-Some files in the library can be under a different license.
+* Some files in the library can be under a different license.
 
 <p> Auto-completion of License field</p>
 <pre>The "License" field is automatically completed by the "Original License" after an upload. 
