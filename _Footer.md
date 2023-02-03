@@ -1,8 +1,9 @@
 <h1> Lucy User Manual </h1>
 <h2> Create OSS List Delivery - Workflow </h2>
 <h3> Create or open Product </h3>
-<p> Go to the overview page of all products - Lucy - Products </p>
-<p> Search if your product has already been created. If yes, then open the detail view of the product, otherwise create a new product via the "Create a new Product" button and fill all necessary fields as needed.</p>
+Go to the overview page of all products - Lucy - Products
+Search if your product has already been created. If yes, then open the detail view of the product, otherwise create a new product via the "Create a new Product" button and fill all necessary fields as needed.
+
 <h3> Upload BOM </h3>
 <p> 1. Go to your Lucy -Products and choose the product where you want to upload the BOM </p>
 <p> 2. Click on the green "Upload" button, choose the CSV you have downloaded and then click on the blue "Upload" button. The upload status will change to "Processing". Wait and check until it is back to "Successful" to see the new libraries from the upload. </p>
