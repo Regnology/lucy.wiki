@@ -90,12 +90,12 @@ Save your changes with the "Save" button. </p>
 * License Of Files: These are licenses found through a deep scan with different tools (e.g. Fossology, FossID) or manually in the source code archive. 
 * Some files in the library can be under a different license.
 
-<p> Auto-completion of License field</p>
-<pre>The "License" field is automatically completed by the "Original License" after an upload. 
-Licenses that could not be detected automatically are indicated as "Unknown" licenses.
-Different license names must be mapped using the License Naming Mapping list and adjust the list, if licenses cannot be identified correctly.
-The "License To Publish" field is automatically completed from the "license" field if no license has been set for it yet. 
-The license with the lowest risk is always selected for "OR" links.</pre>
+<b>Auto-completion of License field</b>
+* The "License" field is automatically completed by the "Original License" after an upload. 
+* Licenses that could not be detected automatically are indicated as "Unknown" licenses.
+* Different license names must be mapped using the License Naming Mapping list and adjust the list, if licenses cannot be identified correctly.
+* The "License To Publish" field is automatically completed from the "license" field if no license has been set for it yet. 
+* The license with the lowest risk is always selected for "OR" links.
 
 <p> License URL</p>
 <pre>The "License URL" field is intended for the link to the license text. This should also be about the specific license text of a library.
