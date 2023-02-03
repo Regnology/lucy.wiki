@@ -97,12 +97,11 @@ Save your changes with the "Save" button. </p>
 * The "License To Publish" field is automatically completed from the "license" field if no license has been set for it yet. 
 * The license with the lowest risk is always selected for "OR" links.
 
-<p> License URL</p>
-<pre>The "License URL" field is intended for the link to the license text. This should also be about the specific license text of a library.
-If the link to a specific version is not available, then the link to the general version or to the previous or next version can be entered 
-(e.g. github master branch). 
-Here it must be ensured that the license has not changed in different versions. Multiple links can be entered separated with a ",".
-The license URL will be used by the "License Text" field.</pre>
+<b>License URL</b>
+* The "License URL" field is intended for the link to the license text. This should also be about the specific license text of a library.
+* If the link to a specific version is not available, then the link to the general version or to the previous or next version can be entered (e.g. github master branch). <br>
+* Here it must be ensured that the license has not changed in different versions. Multiple links can be entered separated with a ",".
+* The license URL will be used by the "License Text" field.
 
 <p> Auto-completion of License URL field</p>
 <pre>If the Library Type is set and the field itself is empty, then it will automatically try to find the correct URL after saving. 
