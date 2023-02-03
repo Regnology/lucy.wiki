@@ -37,7 +37,7 @@ Search if your product has already been created. If yes, then open the detail vi
 <img src="https://user-images.githubusercontent.com/124244116/216338719-3e6bf76f-7f0d-49ad-a706-75836582e017.PNG" width="300">
 
 <h3> Check Lists and Archives</h3>
-**License Text Archive** 
+**License Text Archive**
 
 * Unpack the License Text Archive and check if the HTML is displayed correctly and the links work.<br>
 * Check if the information in the HTML are correct. Like the name of the product, version and disclaimer.
