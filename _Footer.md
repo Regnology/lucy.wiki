@@ -136,18 +136,18 @@ Save your changes with the "Save" button. </p>
 <p> Files can be uploaded for a Product, Library or License entity.</p>
 <p> The upload page can be reached via "Upload" -> "Create a new Upload".</p>
 
-<p> Product / Library Upload</p>
-<pre>When uploading for a product, the product ID for which the upload should apply must be set.
-Libraries that are not yet stored in the database are created and stored with the information from the file.
-For already existing libraries, if the file has information for fields of a library that are empty, then they will be filled.
-Libraries are identified by the unique combination of GroupId, ArtifactId and Version.
-An upload never overwrites already existing information!
-The upload for the library entity is identical to that for a product except that no product ID needs to be defined. 
-Libraries are created and empty fields are completed.
-The upload supports different file formats:
-CSV
-XML (created by a CycloneDX plugin)
-JSON (created by Lucy)</pre>
+<b>Product / Library Upload</b>
+* When uploading for a product, the product ID for which the upload should apply must be set.
+* Libraries that are not yet stored in the database are created and stored with the information from the file. For already existing libraries, if the file has information for fields of a library that are empty, then they will be filled.<br>
+* Libraries are identified by the unique combination of GroupId, ArtifactId and Version.
+* An upload never overwrites already existing information!
+* The upload for the library entity is identical to that for a product except that no product ID needs to be defined. 
+* Libraries are created and empty fields are completed.
+
+<p>The upload supports different file formats:</p>
+* CSV
+* XML (created by a CycloneDX plugin)
+* JSON (created by Lucy)
 
 <p> License Upload</p>
 <pre>When uploading licenses, licenses that are not present in the database are created or licenses with missing information are completed.
