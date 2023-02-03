@@ -145,12 +145,12 @@ Save your changes with the "Save" button. </p>
 * Libraries are created and empty fields are completed.
 
 <p>The upload supports different file formats:</p>
-* CSV<br>
-* XML (created by a CycloneDX plugin)<br>
+* CSV
+* XML (created by a CycloneDX plugin)
 * JSON (created by Lucy)
-</br>
 
-<b> License Upload</b>
+
+<b>License Upload</b>
 * When uploading licenses, licenses that are not present in the database are created or licenses with missing information are completed.
 * If missing information of a license should be completed, then the ShortIdentifier must be identical with the value as stored in the database.
 * An upload never overwrites existing information, except for Requirements. 
