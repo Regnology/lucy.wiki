@@ -149,7 +149,6 @@ Save your changes with the "Save" button. </p>
 * XML (created by a CycloneDX plugin)<br>
 * JSON (created by Lucy)<br>
 
-
 <b>License Upload</b>
 * When uploading licenses, licenses that are not present in the database are created or licenses with missing information are completed.
 * If missing information of a license should be completed, then the ShortIdentifier must be identical with the value as stored in the database.
