@@ -59,11 +59,11 @@ License column should not contain toxic licenses (e.g. Strong Copyleft or Forbid
 <h3> Close and Create new Product</h3>
 <p> Edit the product and check the "Delivered" field:</p>
 
-<img src="https://user-images.githubusercontent.com/124244116/216348422-c3a234cf-c25d-40d5-aa5a-2716d8efc10e.png" width="100">
+<img src="https://user-images.githubusercontent.com/124244116/216348422-c3a234cf-c25d-40d5-aa5a-2716d8efc10e.png" width="200">
 
 <p> Create a new version of the same product in Lucy. It is no need to copy other fields from the previous version, only to set the new version of the next release. </p>
 
-![create new version](https://user-images.githubusercontent.com/124244116/216351949-49c3dbcb-d282-47c5-bf38-52f36d7c1bbc.PNG)
+<img src="https://user-images.githubusercontent.com/124244116/216351949-49c3dbcb-d282-47c5-bf38-52f36d7c1bbc.PNG" width="200">
 
 <h2> Fix incorrect Libraries</h2>
 <p> Open the detail view of a library. If it contains wrong information, click on "Edit" and change the respective fields. 
