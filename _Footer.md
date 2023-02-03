@@ -145,10 +145,9 @@ Save your changes with the "Save" button. </p>
 * Libraries are created and empty fields are completed.
 
 <p>The upload supports different file formats:</p>
-* CSV
-* XML (created by a CycloneDX plugin)
+* CSV<br>
+* XML (created by a CycloneDX plugin)<br>
 * JSON (created by Lucy)
-
 
 <b>License Upload</b>
 * When uploading licenses, licenses that are not present in the database are created or licenses with missing information are completed.
