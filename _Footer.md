@@ -79,7 +79,8 @@ License: These are the licenses of the whole library. Mostly defined by the copy
 Here we have and specify licenses with "OR" and "AND" links.
 License To Publish: These are the licenses you want to publish in your reports. 
 In case of "OR" links the license with the lowest risk is selected. Only "AND" linked licenses can be specified.
-License Of Files: These are licenses found through a deep scan with different tools (e.g. Fossology, FossID) or manually in the source code archive. 
+License Of Files: These are licenses found through a deep scan with different tools (e.g. Fossology, FossID) 
+or manually in the source code archive. 
 Some files in the library can be under a different license.</pre>
 
 <p> Auto-completion of License field</p>
@@ -91,7 +92,8 @@ The license with the lowest risk is always selected for "OR" links.</pre>
 
 <p> License URL</p>
 <pre>The "License URL" field is intended for the link to the license text. This should also be about the specific license text of a library.
-If the link to a specific version is not available, then the link to the general version or to the previous or next version can be entered (e.g. github master branch). 
+If the link to a specific version is not available, then the link to the general version or to the previous or next version can be entered 
+(e.g. github master branch). 
 Here it must be ensured that the license has not changed in different versions. Multiple links can be entered separated with a ",".
 The license URL will be used by the "License Text" field.</pre>
 
@@ -134,10 +136,8 @@ Libraries that are not yet stored in the database are created and stored with th
 For already existing libraries, if the file has information for fields of a library that are empty, then they will be filled.
 Libraries are identified by the unique combination of GroupId, ArtifactId and Version.
 An upload never overwrites already existing information!
-
 The upload for the library entity is identical to that for a product except that no product ID needs to be defined. 
 Libraries are created and empty fields are completed.</pre>
-
 <pre>The upload supports different file formats:
 CSV
 XML (created by a CycloneDX plugin)
@@ -146,8 +146,8 @@ JSON (created by Lucy)</pre>
 <p> License Upload</p>
 <pre>When uploading licenses, licenses that are not present in the database are created or licenses with missing information are completed.
 If missing information of a license should be completed, then the ShortIdentifier must be identical with the value as stored in the database.
-An upload never overwrites existing information, except for Requirements. A license always contains exactly the requirements that were defined in the file.</pre>
-
+An upload never overwrites existing information, except for Requirements. 
+A license always contains exactly the requirements that were defined in the file.</pre>
 <pre>The upload supports different file formats:
 CSV
 JSON (created by Lucy)</pre>
