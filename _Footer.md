@@ -118,19 +118,18 @@ Save your changes with the "Save" button. </p>
 * For Github URLs it is sufficient if the link points to a specific file (e.g. License.txt), because for Github there is already the support that only the content of the file is downloaded.<br> 
 * For other platforms, such as Bitbucket or Gitlab, the URL to the "raw" content should be stored in the best case. Otherwise, the downloaded content should be manually adjusted afterwards.
 
-<p> Source Code URL</p>
-<pre>The "Source Code URL" field is the link to the downloadable source code archive. You should make sure that the URL is the link to the archive with the uncompiled files.
-The URL must be the direct download of the archive, so when you click on the link, the download should start directly. 
-This is necessary because this link is also used for creating the "Source Code Archives" for products, otherwise the correct archive will not be downloaded.</pre>
+<b>Source Code URL</b>
+* The "Source Code URL" field is the link to the downloadable source code archive. You should make sure that the URL is the link to the archive with the uncompiled files.
+* The URL must be the direct download of the archive, so when you click on the link, the download should start directly. 
+* This is necessary because this link is also used for creating the "Source Code Archives" for products, otherwise the correct archive will not be downloaded.
 
-<p> Auto-completion of Source Code URL field</p>
-<pre>If the Library Type is set and the field itself is empty, then it will automatically try to find the correct URL after saving. 
-If no URL can be found, then "No URL found" is set.
-Auto-completion is working for the following Library Types: github, golang, maven, npm, nuget, pypi.</pre>
+<b>Auto-completion of Source Code URL field</b>
+* If the Library Type is set and the field itself is empty, then it will automatically try to find the correct URL after saving. If no URL can be found, then "No URL found" is set.<br>
+* Auto-completion is working for the following Library Types: github, golang, maven, npm, nuget, pypi.
 
-<p> Comment</p>
-<pre>The comment field can be used for any additional information about the library. 
-This can be information about modifications, delivery info or explanations about certain decisions etc.</pre>
+<b>Comment</b>
+* The comment field can be used for any additional information about the library. 
+* This can be information about modifications, delivery info or explanations about certain decisions etc.
 
 <h2> File Upload</h2>
 <p> When uploading files, a specific format is required depending on the entity and file type.</p> 
