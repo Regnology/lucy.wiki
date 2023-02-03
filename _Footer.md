@@ -148,7 +148,7 @@ Save your changes with the "Save" button. </p>
 * CSV<br>
 * XML (created by a CycloneDX plugin)<br>
 * JSON (created by Lucy)
-<br>
+</br>
 
 <b>License Upload</b>
 * When uploading licenses, licenses that are not present in the database are created or licenses with missing information are completed.
