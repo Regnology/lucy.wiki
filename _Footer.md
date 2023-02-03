@@ -103,22 +103,20 @@ Save your changes with the "Save" button. </p>
 * Here it must be ensured that the license has not changed in different versions. Multiple links can be entered separated with a ",".
 * The license URL will be used by the "License Text" field.
 
-<p> Auto-completion of License URL field</p>
-<pre>If the Library Type is set and the field itself is empty, then it will automatically try to find the correct URL after saving. 
-If no URL can be found, then "No URL found" is set.
-Auto-completion is working for the following Library Types: github, golang, maven, npm, nuget, pypi.</pre>
+<b>Auto-completion of License URL field</b>
+* If the Library Type is set and the field itself is empty, then it will automatically try to find the correct URL after saving. If no URL can be found, then "No URL found" is set.<br>
+* Auto-completion is working for the following Library Types: github, golang, maven, npm, nuget, pypi.
 
-<p> License Text</p>
-<pre>The "License Text" field contains the complete license text, which must be published, of the library. 
-The license texts of different licenses are appended under each other. Multiple "=" characters should be used as separator.
-The license text should be formatted using HTML. The "Preview" field shows the HTML code rendered.</pre>
+<b>License Text>/b>
+* The "License Text" field contains the complete license text, which must be published, of the library. 
+* The license texts of different licenses are appended under each other. Multiple "=" characters should be used as separator.
+* The license text should be formatted using HTML. The "Preview" field shows the HTML code rendered.
 
-<p> Auto-completion of License Text field</p>
-<pre>If the license URL is set and the field itself is empty, then the license text is automatically downloaded from the URL after saving.
-Here you must pay attention which license URL is set, because the complete HTML page is always downloaded. 
-For Github URLs it is sufficient if the link points to a specific file (e.g. License.txt), because for Github there is already the support that only the content of the file is downloaded. 
-For other platforms, such as Bitbucket or Gitlab, the URL to the "raw" content should be stored in the best case. 
-Otherwise, the downloaded content should be manually adjusted afterwards.</pre>
+<b>Auto-completion of License Text field</b>
+* If the license URL is set and the field itself is empty, then the license text is automatically downloaded from the URL after saving.
+* Here you must pay attention which license URL is set, because the complete HTML page is always downloaded. 
+* For Github URLs it is sufficient if the link points to a specific file (e.g. License.txt), because for Github there is already the support that only the content of the file is downloaded.<br> 
+* For other platforms, such as Bitbucket or Gitlab, the URL to the "raw" content should be stored in the best case. Otherwise, the downloaded content should be manually adjusted afterwards.
 
 <p> Source Code URL</p>
 <pre>The "Source Code URL" field is the link to the downloadable source code archive. You should make sure that the URL is the link to the archive with the uncompiled files.
