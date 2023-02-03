@@ -25,7 +25,7 @@ Search if your product has already been created. If yes, then open the detail vi
 
 <p> You can use the "Reload" button to check if the upload status and libraries has changed.</p>
 
-<img src="https://user-images.githubusercontent.com/124244116/216335756-04b16469-dfe7-47aa-ac87-774d8005c6c6.png" width="75">
+<img src="https://user-images.githubusercontent.com/124244116/216335756-04b16469-dfe7-47aa-ac87-774d8005c6c6.png" width="50">
 
 <h3> Download Lists and Archives</h3>
 <p> Download the "Publish" OSS list, License Text Archive and the "Delivery" Source Code Archive from the "Reports" tab.</p>
