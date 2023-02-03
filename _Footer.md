@@ -149,14 +149,15 @@ Save your changes with the "Save" button. </p>
 * XML (created by a CycloneDX plugin)<br>
 * JSON (created by Lucy)<br>
 
-<p> License Upload</p>
-<pre>When uploading licenses, licenses that are not present in the database are created or licenses with missing information are completed.
-If missing information of a license should be completed, then the ShortIdentifier must be identical with the value as stored in the database.
-An upload never overwrites existing information, except for Requirements. 
-A license always contains exactly the requirements that were defined in the file.
-The upload supports different file formats:
-CSV
-JSON (created by Lucy)</pre>
+<b>License Upload</b>
+* When uploading licenses, licenses that are not present in the database are created or licenses with missing information are completed.
+* If missing information of a license should be completed, then the ShortIdentifier must be identical with the value as stored in the database.
+* An upload never overwrites existing information, except for Requirements. 
+* A license always contains exactly the requirements that were defined in the file.
+
+<p>The upload supports different file formats:</p>
+* CSV<br>
+* JSON (created by Lucy)<br>
 
 <h2> Fossology</h2>
 <p> Lucy can start scans of libraries via Fossology's API. For this, the source code (URL) must be stored in the library.</p>
