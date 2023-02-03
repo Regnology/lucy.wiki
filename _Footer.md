@@ -25,14 +25,16 @@ Search if your product has already been created. If yes, then open the detail vi
 
 <p> You can use the "Reload" button to check if the upload status and libraries has changed.</p>
 
-![reload](https://user-images.githubusercontent.com/124244116/216335756-04b16469-dfe7-47aa-ac87-774d8005c6c6.png)
+<img src="https://user-images.githubusercontent.com/124244116/216335756-04b16469-dfe7-47aa-ac87-774d8005c6c6.png" width="75">
 
 <h3> Download Lists and Archives</h3>
 <p> Download the "Publish" OSS list, License Text Archive and the "Delivery" Source Code Archive from the "Reports" tab.</p>
 
-![publish repo](https://user-images.githubusercontent.com/124244116/216338589-9af06436-f3b1-40b5-b18e-f0aea4ce738b.PNG)
-![archive repo](https://user-images.githubusercontent.com/124244116/216338681-2b24a849-edfd-40d6-9711-a76a4e50cfaa.PNG)
-![source code archive repo](https://user-images.githubusercontent.com/124244116/216338719-3e6bf76f-7f0d-49ad-a706-75836582e017.PNG)
+<img src="https://user-images.githubusercontent.com/124244116/216338589-9af06436-f3b1-40b5-b18e-f0aea4ce738b.PNG" width="100">
+<br>
+<img src="https://user-images.githubusercontent.com/124244116/216338681-2b24a849-edfd-40d6-9711-a76a4e50cfaa.PNG" width="100">
+<br>
+<img src="https://user-images.githubusercontent.com/124244116/216338719-3e6bf76f-7f0d-49ad-a706-75836582e017.PNG" width="100">
 
 <h3> Check Lists and Archives</h3>
 <p> License Text Archive</p>
@@ -57,7 +59,7 @@ License column should not contain toxic licenses (e.g. Strong Copyleft or Forbid
 <h3> Close and Create new Product</h3>
 <p> Edit the product and check the "Delivered" field:</p>
 
-![delivered](https://user-images.githubusercontent.com/124244116/216348422-c3a234cf-c25d-40d5-aa5a-2716d8efc10e.png)
+<img src="https://user-images.githubusercontent.com/124244116/216348422-c3a234cf-c25d-40d5-aa5a-2716d8efc10e.png" width="100">
 
 <p> Create a new version of the same product in Lucy. It is no need to copy other fields from the previous version, only to set the new version of the next release. </p>
 
