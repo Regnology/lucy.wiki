@@ -147,7 +147,9 @@ Save your changes with the "Save" button. </p>
 <p>The upload supports different file formats:</p>
 * CSV<br>
 * XML (created by a CycloneDX plugin)<br>
-* JSON (created by Lucy)
+* JSON (created by Lucy)<br>
+
+
 
 <b>License Upload</b>
 * When uploading licenses, licenses that are not present in the database are created or licenses with missing information are completed.
