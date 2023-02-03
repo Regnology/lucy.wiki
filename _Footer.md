@@ -169,8 +169,6 @@ JSON (created by Lucy)</pre>
 <p> In order to enable and use Fossology in Lucy, the docker-compose.yml must be adapted.</p>
 <p> The following keys are provided for the Fossology integration:</p>
 
-![fossology](https://user-images.githubusercontent.com/124244116/216552134-4761b36f-ff22-4fc1-89fb-abc03124ca97.PNG)
-
 <h3> API Token</h3>
 <p> In order for Lucy to communicate with Fossology, a token is created in Fossology and stored in Lucy. 
 In Lucy, the token is inserted in the docker-compose.yml file.</p>
