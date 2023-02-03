@@ -164,20 +164,6 @@ Save your changes with the "Save" button. </p>
 <p> After starting the scan in Lucy, a progress bar can be seen, which automatically updates the status of the scan in Fossology.</p>
 <p> After successful completion, you can navigate directly to the result via the link in Link.</p>
 
-<h3> Configuration</h3>
-<p> In order to enable and use Fossology in Lucy, the docker-compose.yml must be adapted.</p>
-<p> The following keys are provided for the Fossology integration:</p>
-
-<h3> API Token</h3>
-<p> In order for Lucy to communicate with Fossology, a token is created in Fossology and stored in Lucy. 
-In Lucy, the token is inserted in the docker-compose.yml file.</p>
-<p> The key for which the token must be inserted is called:
-APPLICATION_FOSSOLOGY_TOKEN=</p>
-<p> In Fossology, you can only create a token for a validity period of one month.
-This means it must be updated manually on a regular basis!</p>
-
-<p> Guide</p>
-
 
 
 
