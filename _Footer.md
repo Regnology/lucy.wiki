@@ -14,10 +14,10 @@ Search if your product has already been created. If yes, then open the detail vi
 <br>
 <img src="https://user-images.githubusercontent.com/124244116/216334318-2cf627e9-4aa4-456a-998f-8fe50ea5cd4f.PNG" width="400"> 
 
-<pre>Upload Status:
+Upload Status:
 Successful: Lucy finished processing the upload.
 Processing: Lucy is still processing the upload. Wait until is finished (if it takes longer than 10 minutes, then an error may have occurred).
-Failure: Lucy could not read and process the upload. Check log files for more information.</pre>
+Failure: Lucy could not read and process the upload. Check log files for more information.
 
 ![succes](https://user-images.githubusercontent.com/124244116/216334812-1e0c7f88-67f1-420c-8508-64f4c7c53d9e.png)
 ![processing](https://user-images.githubusercontent.com/124244116/216334833-b55d8649-a939-44a8-9241-40a7c1c2d511.png)
