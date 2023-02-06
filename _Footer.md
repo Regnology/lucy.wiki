@@ -175,6 +175,24 @@ Save your changes with the "Save" button. </p>
 * The key for which the token must be inserted is called: APPLICATION_FOSSOLOGY_TOKEN= 
 * In Fossology, you can only create a token for a validity period of one month. This means it must be updated manually on a regular basis!
 
+<b>Guide</b>
+* Login to Fossology as the user "lucy".
+* Go to "Edit User Account".
+* Create a new token. The name of the token cannot be the same as a expired token.
+* Set the expiration date to the last possible date and scope to "Read/Write access".
+* After the creation of the token copy the value and edit the docker-compose.yml of Lucy.
+* Execute the following commands:
+
+
+![token](https://user-images.githubusercontent.com/124244116/216962572-9a3ca9bf-645e-4307-9e31-e6bc38027b76.PNG)
+
+
+
+
+
+
+
+
 
 
 
