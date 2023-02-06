@@ -183,7 +183,7 @@ Save your changes with the "Save" button. </p>
 * After the creation of the token copy the value and edit the docker-compose.yml of Lucy.
 * Execute the following commands:
 
-<img src="https://user-images.githubusercontent.com/124244116/216962572-9a3ca9bf-645e-4307-9e31-e6bc38027b76.PNG" width="450">
+<img src="https://user-images.githubusercontent.com/124244116/216962572-9a3ca9bf-645e-4307-9e31-e6bc38027b76.PNG" width="350">
 
 
 
