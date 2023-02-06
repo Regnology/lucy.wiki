@@ -165,5 +165,15 @@ Save your changes with the "Save" button. </p>
 <p> After successful completion, you can navigate directly to the result via the link in Link.</p>
 
 
+<b>Configuration</b>
+* In order to enable and use Fossology in Lucy, the docker-compose.yml must be adapted.
+* The following keys are provided for the Fossology integration:
+
+<img src="Fossology](https://user-images.githubusercontent.com/124244116/216952692-5bc86170-2b9f-4c36-8519-592dfccf6b3b.PNG" width="250">
+
+
+
+
+
 
 
