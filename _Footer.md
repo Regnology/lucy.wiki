@@ -198,6 +198,15 @@ Save your changes with the "Save" button. </p>
 
 <img src="https://user-images.githubusercontent.com/124244116/216967142-681fd6e2-433c-4032-bfb5-c7d8de6a3090.PNG" width="350">
 
+<h2>Email notification</h2>
+<p>Lucy sends emails in the following situations:</p>
+* Creating a new account. The email contains a link to activate the account.
+* Forgotten password. The email contains a link to a page where you can change your password.
+<p>For sending emails to work, a mail server must be configured. The following parameters must be adjusted in the docker-compose.yml file:</p>
+
+<img src="https://user-images.githubusercontent.com/124244116/216969012-c7464eaf-75ae-4c87-9a18-1173336b47e2.PNG" width="350">
+
+
 
 
 
