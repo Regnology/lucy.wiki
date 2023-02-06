@@ -170,6 +170,19 @@ Save your changes with the "Save" button. </p>
 * The following keys are provided for the Fossology integration:
 <img src="https://user-images.githubusercontent.com/124244116/216952692-5bc86170-2b9f-4c36-8519-592dfccf6b3b.PNG" width="650">
 
+<b>API Token</b>
+* In order for Lucy to communicate with Fossology, a token is created in Fossology and stored in Lucy. In Lucy, the token is inserted in the docker-compose.yml file.
+* The key for which the token must be inserted is called: APPLICATION_FOSSOLOGY_TOKEN= 
+* In Fossology, you can only create a token for a validity period of one month. This means it must be updated manually on a regular basis!
+
+
+
+
+
+
+
+
+
 
 
 
