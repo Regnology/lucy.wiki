@@ -196,7 +196,7 @@ Save your changes with the "Save" button. </p>
 * Two different log files are created. One is the main log file: logFile.timestamp.log and the other is the log file for the source code archive in the logs/archiveLogs subdirectory: archivelogFile.timestamp.log
 * The path can be changed in the docker-compose.yml file:
 
-![log](https://user-images.githubusercontent.com/124244116/216967142-681fd6e2-433c-4032-bfb5-c7d8de6a3090.PNG)
+<img src="https://user-images.githubusercontent.com/124244116/216967142-681fd6e2-433c-4032-bfb5-c7d8de6a3090.PNG" width="350">
 
 
 
