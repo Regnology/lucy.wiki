@@ -214,7 +214,7 @@ Save your changes with the "Save" button. </p>
 * If the application is abruptly stopped, then it can happen that the lock remains stuck.
 * Solution: Connect to the database and execute the following command:
 
-<img src="https://user-images.githubusercontent.com/124244116/216971008-e793d1d7-b1c2-403b-9b5d-12b14c7cf7ea.PNG" width="500">
+<img src="https://user-images.githubusercontent.com/124244116/216971008-e793d1d7-b1c2-403b-9b5d-12b14c7cf7ea.PNG" width="650">
 
 * Stackoverflow: https://stackoverflow.com/questions/15528795/liquibase-lock-reasons 
 
