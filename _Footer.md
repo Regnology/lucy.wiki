@@ -207,7 +207,6 @@ Save your changes with the "Save" button. </p>
 <img src="https://user-images.githubusercontent.com/124244116/216969012-c7464eaf-75ae-4c87-9a18-1173336b47e2.PNG" width="350">
 
 <h2>Issues</h2>
-
 <b>Liquibase</b>
 
 * Exception while starting the application: liquibase.exception.LockException: Could not acquire change log lock. Currently locked by ...
@@ -215,7 +214,6 @@ Save your changes with the "Save" button. </p>
 * Solution: Connect to the database and execute the following command:
 
 <img src="https://user-images.githubusercontent.com/124244116/216971008-e793d1d7-b1c2-403b-9b5d-12b14c7cf7ea.PNG" width="700">
-
 
 * Stackoverflow: https://stackoverflow.com/questions/15528795/liquibase-lock-reasons 
 
