@@ -185,6 +185,19 @@ Save your changes with the "Save" button. </p>
 
 <img src="https://user-images.githubusercontent.com/124244116/216962572-9a3ca9bf-645e-4307-9e31-e6bc38027b76.PNG" width="350">
 
+<b>Logging</b>
+* Lucy logs all possible events that happen in the background. 
+* To keep the logs clear, only the most important messages are logged in productive mode. 
+* In the admin area under Logs the log level of the different loggers can be configured to get more or less messages.
+
+<b>Location</b>
+* The log files are in the directory: /path/to/lucy/logs
+* Lucy creates a new log file for each day. The logs are historised for a maximum of 30 days. Older logs are automatically deleted.
+* Two different log files are created. One is the main log file: logFile.timestamp.log and the other is the log file for the source code archive in the logs/archiveLogs subdirectory: archivelogFile.timestamp.log
+* The path can be changed in the docker-compose.yml file:
+
+![log](https://user-images.githubusercontent.com/124244116/216967142-681fd6e2-433c-4032-bfb5-c7d8de6a3090.PNG)
+
 
 
 
