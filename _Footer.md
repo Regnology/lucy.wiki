@@ -147,8 +147,8 @@ Save your changes with the "Save" button. </p>
 <p>The upload supports different file formats:</p>
 * CSV<br>
 
-![CVS](https://user-images.githubusercontent.com/124244116/217463631-c1223260-74c2-4694-9def-bc38564b48c8.PNG)
-![CSV2](https://user-images.githubusercontent.com/124244116/217463701-15bfc1de-94b6-4b3f-8b44-46886957a5a7.PNG)
+<img src="https://user-images.githubusercontent.com/124244116/217463631-c1223260-74c2-4694-9def-bc38564b48c8.PNG" width="250">
+<img src="https://user-images.githubusercontent.com/124244116/217463701-15bfc1de-94b6-4b3f-8b44-46886957a5a7.PNG" width="250">
 
 
 * XML (created by a CycloneDX plugin)<br>
