@@ -157,6 +157,7 @@ Save your changes with the "Save" button. </p>
 * A license always contains exactly the requirements that were defined in the file.
 
 <p>The upload supports different file formats:</p>
+
 * CSV<br>
 * JSON (created by Lucy)<br>
 
