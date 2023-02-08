@@ -145,7 +145,8 @@ Save your changes with the "Save" button. </p>
 * Libraries are created and empty fields are completed.
 
 <p>The upload supports different file formats:</p>
-* CSV - Artifact Id and version are mandatory fields<br>
+
+* CSV - Artifact Id and Version are mandatory fields<br>
 * XML (created by a CycloneDX plugin)<br>
 * JSON (created by Lucy)<br>
 
